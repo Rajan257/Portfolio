@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rajan Rai | Software Developer & AI Enthusiast</title>
+    <meta name="description" content="Portfolio of Rajan Rai, Computer Science Engineering student specializing in AI, Machine Learning, and Full Stack Development.">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;700;900&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+<body>
+
+    <!-- Grid Background overlay -->
+    <div class="bg-grid"></div>
+
+    <!-- Navigation -->
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="logo">Rajan<span>Rai</span>.</a>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Web Projects</a></li>
+                <li><a href="#ai-projects">AI & Research</a></li>
+                <li><a href="#experience">Experience</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="#contact" class="btn btn-outline">Contact Me</a>
+                <!-- Mobile Menu Icon -->
+                <button class="mobile-menu-btn">
+                    <i class="ph ph-list"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero section flex-center">
+            <div class="hero-content">
+                <p class="greeting reveal-up">Hi, my name is</p>
+                <h1 class="hero-title reveal-up delay-1">Rajan Rai.</h1>
+                <h2 class="hero-subtitle reveal-up delay-2">I build intelligent systems.</h2>
+                <p class="hero-desc reveal-up delay-3">
+                    Computer Science Engineering student passionate about building scalable web applications, 
+                    automation tools, and AI-driven systems. I work across full-stack development and machine learning to craft premium digital experiences.
+                </p>
+                <div class="hero-btns reveal-up delay-4">
+                    <a href="#projects" class="btn btn-primary">
+                        <i class="ph ph-rocket-launch"></i> View Projects
+                    </a>
+                    <a href="#" class="btn btn-outline">
+                        <i class="ph ph-download-simple"></i> Download Resume
+                    </a>
+                </div>
+                <div class="social-links reveal-up delay-5">
+                    <a href="https://github.com/Rajan257" target="_blank" aria-label="GitHub"><i class="ph ph-github-logo"></i></a>
+                    <a href="https://www.linkedin.com/in/Rajan257" target="_blank" aria-label="LinkedIn"><i class="ph ph-linkedin-logo"></i></a>
+                    <a href="mailto:rajanbhatt257@gmail.com" aria-label="Email"><i class="ph ph-envelope-simple"></i></a>
+                </div>
+            </div>
+            
+            <div class="hero-visual reveal-up delay-3">
+                <div class="glow-orb orb-1"></div>
+                <div class="glow-orb orb-2"></div>
+                <div class="code-window">
+                    <div class="window-header">
+                        <span class="dot red"></span>
+                        <span class="dot yellow"></span>
+                        <span class="dot green"></span>
+                    </div>
+                    <div class="window-body">
+<pre><code><span class="keyword">const</span> <span class="variable">developer</span> = {
+    <span class="property">name</span>: <span class="string">"Rajan Rai"</span>,
+    <span class="property">role</span>: <span class="string">"Software Developer"</span>,
+    <span class="property">interests</span>: [
+        <span class="string">"AI"</span>, 
+        <span class="string">"Full Stack"</span>, 
+        <span class="string">"Machine Learning"</span>
+    ]
+};</code></pre>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about section container">
+            <h2 class="section-heading reveal-up"><span class="heading-num">01.</span> About Me</h2>
+            <div class="about-grid">
+                <div class="about-text reveal-up">
+                    <p>
+                        I am a B.Tech Computer Science Engineering student at <strong>Babu Banarasi Das University (2023-2027)</strong> 
+                        with strong expertise in AI, Machine Learning, Full Stack Development, and IoT systems.
+                    </p>
+                    <p>
+                        I focus on building intelligent applications, automation systems, and scalable web platforms. 
+                        By combining backend engineering, complex AI models, and modern frontend frameworks, 
+                        I create solutions that make a real difference.
+                    </p>
+                    
+                    <div class="interests-container mt-4">
+                        <h3 class="mb-2">Core Interests</h3>
+                        <ul class="interest-list">
+                            <li><i class="ph-fill ph-caret-right"></i> Artificial Intelligence</li>
+                            <li><i class="ph-fill ph-caret-right"></i> Machine Learning</li>
+                            <li><i class="ph-fill ph-caret-right"></i> Full Stack Development</li>
+                            <li><i class="ph-fill ph-caret-right"></i> Automation Systems</li>
+                            <li><i class="ph-fill ph-caret-right"></i> Computer Vision</li>
+                            <li><i class="ph-fill ph-caret-right"></i> System Design</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="about-image reveal-up delay-2">
+                    <div class="image-wrapper">
+                        <img src="./assets/images/profile.jpg" alt="Rajan Rai Profile" style="width: 100%; height: 100%; object-fit: cover; display: block; border-radius: var(--border-radius);">
+                        <div class="image-overlay"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills section container">
+            <h2 class="section-heading reveal-up"><span class="heading-num">02.</span> Technical Arsenal</h2>
+            
+            <div class="skills-grid">
+                <div class="skill-category reveal-up">
+                    <div class="skill-header">
+                        <i class="ph ph-code"></i>
+                        <h3>Languages</h3>
+                    </div>
+                    <div class="skill-pills">
+                        <span>Java</span><span>Python</span><span>C</span><span>JavaScript</span><span>SQL</span>
+                    </div>
+                </div>
+
+                <div class="skill-category reveal-up delay-1">
+                    <div class="skill-header">
+                        <i class="ph ph-cube"></i>
+                        <h3>Frameworks & Libraries</h3>
+                    </div>
+                    <div class="skill-pills">
+                        <span>Node.js</span><span>Express.js</span><span>Flask</span><span>OpenCV</span>
+                    </div>
+                </div>
+
+                <div class="skill-category reveal-up delay-2">
+                    <div class="skill-header">
+                        <i class="ph ph-globe"></i>
+                        <h3>Web Technologies</h3>
+                    </div>
+                    <div class="skill-pills">
+                        <span>HTML</span><span>CSS</span><span>React.js</span><span>REST APIs</span><span>JSON</span>
+                    </div>
+                </div>
+
+                <div class="skill-category reveal-up delay-3">
+                    <div class="skill-header">
+                        <i class="ph ph-database"></i>
+                        <h3>Databases</h3>
+                    </div>
+                    <div class="skill-pills">
+                        <span>MySQL</span><span>MongoDB</span><span>SQLite</span>
+                    </div>
+                </div>
+
+                <div class="skill-category reveal-up delay-4">
+                    <div class="skill-header">
+                        <i class="ph ph-cpu"></i>
+                        <h3>Core CS</h3>
+                    </div>
+                    <div class="skill-pills">
+                        <span>Data Structures</span><span>Algorithms</span><span>OOP</span><span>DBMS</span><span>Operating Systems</span><span>Networks</span><span>System Design</span>
+                    </div>
+                </div>
+
+                <div class="skill-category reveal-up delay-5">
+                    <div class="skill-header">
+                        <i class="ph ph-wrench"></i>
+                        <h3>Tools & Others</h3>
+                    </div>
+                    <div class="skill-pills">
+                        <span>Git</span><span>GitHub</span><span>Postman</span><span>Linux</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Web Projects Section -->
+        <section id="projects" class="projects section container">
+            <h2 class="section-heading reveal-up"><span class="heading-num">03.</span> Web Developments</h2>
+            
+            <!-- Project 1 -->
+            <div class="project-showcase reveal-up">
+                <div class="project-content">
+                    <p class="project-overline">Full Stack Platform</p>
+                    <h3 class="project-title">Local Link - Service Marketplace</h3>
+                    <div class="project-description">
+                        <p>A web platform that connects local customers with nearby service providers. Users can search for services, view providers, and contact them easily. Focuses on improving accessibility of neighborhood services through a digital marketplace.</p>
+                    </div>
+                    <ul class="project-tech-list">
+                        <li>React</li>
+                        <li>Node.js</li>
+                        <li>Express</li>
+                        <li>MongoDB</li>
+                    </ul>
+                    <div class="project-links">
+                        <a href="https://github.com/Rajan257/neighbourhood-service-marketplace.git" target="_blank" aria-label="GitHub Link"><i class="ph ph-github-logo"></i></a>
+                        <a href="https://local-link-dusky.vercel.app/" target="_blank" aria-label="External Link"><i class="ph ph-arrow-square-out"></i></a>
+                    </div>
+                </div>
+                <div class="project-image-box">
+                    <a href="https://local-link-dusky.vercel.app/" target="_blank">
+                        <div class="img-wrapper">
+                            <img src="./assets/images/local_link.png" alt="Local Link Website Thumbnail">
+                            <div class="img-overlay"></div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Project 2 -->
+            <div class="project-showcase reverse reveal-up">
+                <div class="project-content">
+                    <p class="project-overline">Smart Campus</p>
+                    <h3 class="project-title">Campus Nova 2.0</h3>
+                    <div class="project-description">
+                        <p>A smart campus ecosystem that centralizes multiple campus services into a unified digital platform. It simplifies communication, service access, and digital interaction for students and administrators.</p>
+                    </div>
+                    <ul class="project-tech-list">
+                        <li>Smart Services</li>
+                        <li>Communication Tools</li>
+                        <li>Centralized Utilities</li>
+                    </ul>
+                    <div class="project-links">
+                        <a href="https://nova-2-0-mu.vercel.app/" target="_blank" aria-label="External Link"><i class="ph ph-arrow-square-out"></i></a>
+                    </div>
+                </div>
+                <div class="project-image-box">
+                    <a href="https://nova-2-0-mu.vercel.app/" target="_blank">
+                        <div class="img-wrapper">
+                            <img src="./assets/images/campus_nova.png" alt="Campus Nova Website Thumbnail">
+                            <div class="img-overlay"></div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Project 3 -->
+            <div class="project-showcase reveal-up">
+                <div class="project-content">
+                    <p class="project-overline">Modern Portfolio</p>
+                    <h3 class="project-title">Niharika Literature Platform</h3>
+                    <div class="project-description">
+                        <p>A modern responsive platform designed with a focus on immersive UI, smooth navigation, and optimized performance to showcase poetic collections and literary art.</p>
+                    </div>
+                    <ul class="project-tech-list">
+                        <li>Modern UI</li>
+                        <li>Responsive</li>
+                        <li>Performance Optimized</li>
+                    </ul>
+                    <div class="project-links">
+                        <a href="https://niharika-coral.vercel.app/" target="_blank" aria-label="External Link"><i class="ph ph-arrow-square-out"></i></a>
+                    </div>
+                </div>
+                <div class="project-image-box">
+                    <a href="https://niharika-coral.vercel.app/" target="_blank">
+                        <div class="img-wrapper">
+                            <img src="./assets/images/niharika.png" alt="Niharika Website Thumbnail">
+                            <div class="img-overlay"></div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Project 4 (Other) -->
+            <div class="more-projects mb-4 reveal-up">
+                <h3 class="mb-2">Other Web Projects</h3>
+                <div class="small-project-card">
+                    <div class="card-top">
+                        <i class="ph-fill ph-folder-open icon-large"></i>
+                        <a href="https://github.com/Rajan257/Job-finder.git" target="_blank"><i class="ph ph-github-logo"></i></a>
+                    </div>
+                    <h4>Job Finder Platform</h4>
+                    <p>A job discovery platform that helps users explore available job opportunities and apply efficiently. The system organizes listings and improves job search accessibility.</p>
+                    <ul class="tech-inline">
+                        <li>JavaScript</li>
+                        <li>Node.js</li>
+                        <li>HTML/CSS</li>
+                    </ul>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- AI Projects Section -->
+        <section id="ai-projects" class="ai-projects section container">
+            <h2 class="section-heading reveal-up"><span class="heading-num">04.</span> AI & Research Engineering</h2>
+            <div class="ai-grid">
+                
+                <div class="ai-card reveal-up">
+                    <div class="ai-card-content">
+                        <div class="header">
+                            <i class="ph-fill ph-brain"></i>
+                            <h3>Fake News Detection</h3>
+                        </div>
+                        <p>A machine learning system that detects misinformation in news articles using natural language processing techniques such as TF-IDF vectorization and classification algorithms.</p>
+                        <div class="tech-stack mt-auto">
+                            <span>Python</span><span>Scikit-learn</span><span>NLP</span><span>Flask</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="ai-card reveal-up delay-1">
+                    <div class="ai-card-content">
+                        <div class="header">
+                            <i class="ph-fill ph-plant"></i>
+                            <h3>Smart Irrigation System</h3>
+                        </div>
+                        <p>An intelligent irrigation automation system that uses IoT sensor data and machine learning predictions to optimize water usage in agriculture.</p>
+                        <div class="tech-stack mt-auto">
+                            <span>Python</span><span>Arduino</span><span>IoT</span><span>ML</span><span>ThingSpeak</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="ai-card reveal-up delay-2">
+                    <div class="ai-card-content">
+                        <div class="header">
+                            <i class="ph-fill ph-microphone-stage"></i>
+                            <h3>Jarvis Voice Assistant</h3>
+                        </div>
+                        <p>A desktop automation assistant that executes tasks through voice commands including web search, news updates, and system automation.</p>
+                        <div class="tech-stack mt-auto">
+                            <span>Python</span><span>SpeechRecognition</span><span>TTS</span><span>Automation</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="ai-card reveal-up delay-3">
+                    <div class="ai-card-content">
+                        <div class="header">
+                            <i class="ph-fill ph-ev-station"></i>
+                            <h3>Unified EV Network</h3>
+                        </div>
+                        <p>Developing a centralized payment and billing platform integrating multiple EV charging providers into one interoperable network with real-time usage tracking.</p>
+                        <div class="tech-stack mt-auto">
+                            <span>MERN</span><span>Node.js</span><span>Express.js</span><span>MongoDB</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Experience & Honors -->
+        <section id="experience" class="experience section container">
+            <h2 class="section-heading reveal-up"><span class="heading-num">05.</span> Experience & Achievements</h2>
+            <div class="timeline">
+                
+                <div class="timeline-item reveal-up">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">2024 - Present</span>
+                        <h3 class="timeline-title">Student Research Volunteer</h3>
+                        <h4 class="timeline-org">Artificial Intelligence Research Centre (AIRC) – BBD University</h4>
+                        <p>Working on AI based research discussions, prototype development, and machine learning experimentation.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item reveal-up">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">2023 - 2025</span>
+                        <h3 class="timeline-title">Volunteer</h3>
+                        <h4 class="timeline-org">National Service Scheme (NSS) – BBD University</h4>
+                        <p>Participated in social initiatives, event coordination, and public awareness campaigns. Recognized as Active NSS Volunteer.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item reveal-up">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">Honors</span>
+                        <h3 class="timeline-title">Awards & Achievements</h3>
+                        <ul class="achievement-list">
+                            <li><i class="ph-fill ph-medal"></i> Multiple-time Public Speaking Winner – NSS</li>
+                            <li><i class="ph-fill ph-trophy"></i> Science Exhibition Winner (Intermediate Level)</li>
+                            <li><i class="ph-fill ph-certificate"></i> Active NSS Volunteer Recognition – BBD University</li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact section container reveal-up">
+            <div class="contact-box">
+                <span class="contact-overline">06. What's Next?</span>
+                <h2 class="contact-title">Get In Touch</h2>
+                <p class="contact-desc">
+                    I'm currently looking for new opportunities as a developer. Whether you have a question, a project proposition, or just want to say hi, my inbox is always open!
+                </p>
+                <a href="mailto:rajanbhatt257@gmail.com" class="btn btn-primary contact-btn">Say Hello <i class="ph ph-paper-plane-tilt"></i></a>
+                
+                <div class="contact-info mt-4">
+                    <p><i class="ph ph-phone"></i> +91-9580811395</p>
+                    <p><i class="ph ph-envelope"></i> rajanbhatt257@gmail.com</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-socials">
+            <a href="https://github.com/Rajan257" target="_blank"><i class="ph ph-github-logo"></i></a>
+            <a href="https://www.linkedin.com/in/Rajan257" target="_blank"><i class="ph ph-linkedin-logo"></i></a>
+        </div>
+        <p>Built by Rajan Rai • Engineered with Passion</p>
+    </footer>
+
+    <script src="./assets/js/main.js"></script>
+</body>
+</html>
